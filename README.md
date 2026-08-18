@@ -30,6 +30,45 @@ The chatbot identifies the user's intent using predefined **keywords and rules**
 > **Note:** CollegeAssist is a rule-based chatbot. It does not use a machine-learning model or generative AI API.
 
 ---
+---
+
+## 🎬 Project Demo
+
+### 💬 Live Chat Interface
+
+<p align="center">
+  <img src="./screenshots/chatbot-home.png" alt="CollegeAssist chatbot home screen" width="800">
+</p>
+
+### 🧠 Rule-Based Conversation
+
+<p align="center">
+  <img src="./screenshots/chatbot-conversation.png" alt="CollegeAssist chatbot conversation" width="800">
+</p>
+
+### 🛡️ Fallback Handling
+
+<p align="center">
+  <img src="./screenshots/chatbot-fallback.png" alt="CollegeAssist fallback response" width="800">
+</p>
+
+> The chatbot identifies predefined intents using keyword-based rules and retrieves the corresponding information from MySQL.
+### 🔄 Demo Flow
+
+```text
+👨‍🎓 Student
+     │
+     ▼
+💬 Enters Question
+     │
+     ▼
+🎯 Rule-Based Intent Detection
+     │
+     ▼
+🗄️ MySQL Database
+     │
+     ▼
+🤖 Chatbot Response
 
 ## ✨ Features
 
