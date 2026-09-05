@@ -1,3 +1,4 @@
+import os
 import re
 import mysql.connector
 
@@ -8,10 +9,10 @@ import mysql.connector
 
 def connect_database():
     return mysql.connector.connect(
-        host="localhost",
-        user="root",
-        password="admin",
-        database="collegeassist"
+        host=os.environ.get("DB_HOST"),
+        user=os.environ.get("DB_USER"),
+        password=os.environ.get("DB_PASSWORD"),
+        database=os.environ.get("DB_NAME")
     )
 
 
